@@ -203,4 +203,28 @@ npm test
 - **Institution:** Department of Computer Science and Engineering
 
 <!--TRACKER_START-->
+### Project snapshot
+
+**Total commits:** 19
+
+**Contributors:** Jalisa Malik (19)
+
+**Languages:** JavaScript 79.0% · CSS 19.5% · Dockerfile 0.8% · HTML 0.7%
+
+### Latest commits
+
+| Commit | Message | Author | Date |
+|---|---|---|---|
+| [`3bb55a3`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/3bb55a37ac22d56543f6fb5dad554d8362dcd6a5) | ci: add README tracker | Jalisa Malik | 2026-12-27 |
+| [`b86e177`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/b86e1773f5a6c2f88643dfaabca4883b6ef5ad03) | feat(p13): AI-generated task descriptions via backend, with graceful fal | Jalisa Malik | 2026-10-21 |
+| [`6133be6`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/6133be69f628d107145812bee50f8b68c5c411f9) | fix: restore passing test in CI pipeline | Jalisa Malik | 2026-10-20 |
+| [`a028868`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/a028868864ff8c0c4ec57ef34bac70487a066e09) | test: deliberately break test for CI failure demo | Jalisa Malik | 2026-10-20 |
+| [`ff5b3af`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/ff5b3afe1fa5621c54fbb59e74aba370d5f2c3a6) | feat(p12): CI pipeline with GitHub Actions, Jest and Supertest | Jalisa Malik | 2026-10-20 |
+| [`2827a13`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/2827a13f2e385ebe5866f64d3931b0b9733c5e80) | feat(p11): Dockerfiles and docker-compose for frontend, backend and Mong | Jalisa Malik | 2026-10-20 |
+| [`3598153`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/35981538149a8ed5ba93ffdc629c7108748243b9) | feat(p10): EventEmitter task-created / task-deleted notifications, non-b | Jalisa Malik | 2026-10-12 |
+| [`caaa443`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/caaa4436c4248587cd149424f5ee99cf7131bffd) | perf(p9): node-cache for GET /tasks with per-user keys and invalidation  | Jalisa Malik | 2026-09-28 |
+| [`6ddeadb`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/6ddeadbe80d7c8f6856c25643721eeb837d5064b) | feat(p7): JWT authentication, bcrypt hashing, protected routes, input va | Jalisa Malik | 2026-09-21 |
+| [`cf35c97`](https://github.com/jalisa2106/task-manager-api-24dcs049/commit/cf35c97472930e3b951da773f6090213d2083e38) | feat(p6): full-stack integration - edit, delete confirmation, toast, sha | Jalisa Malik | 2026-09-20 |
+
+<sub>Tracker last ran: 27 Dec 2026, 04:30 PM IST</sub>
 <!--TRACKER_END-->
